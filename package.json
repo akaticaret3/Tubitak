@@ -1,0 +1,26 @@
+{
+  "name": "okulveisguvenligi",
+  "version": "1.0.0",
+  "description": "OkulveIsGuvenligi",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paradoxxo1/OkulveIsGuvenligi.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/paradoxxo1/OkulveIsGuvenligi/issues"
+  },
+  "homepage": "https://github.com/paradoxxo1/OkulveIsGuvenligi#readme",
+  "dependencies": {
+    "node-cron": "^4.2.1",
+    "resend": "^6.5.2"
+  }
+}
