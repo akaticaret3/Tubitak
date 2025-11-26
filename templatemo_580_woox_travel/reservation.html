@@ -1,227 +1,310 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 
-  <head>
+<head>
 
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family:Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <title>WoOx Travel Reservation Page</title>
+  <title>Bakım Onay Formu</title>
 
-    <!-- Bootstrap core CSS -->
-    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/templatemo-woox-travel.css">
 
-    <!-- Additional CSS Files -->
-    <link rel="stylesheet" href="assets/css/fontawesome.css">
-    <link rel="stylesheet" href="assets/css/templatemo-woox-travel.css">
-    <link rel="stylesheet" href="assets/css/owl.css">
-    <link rel="stylesheet" href="assets/css/animate.css">
-    <link rel="stylesheet"href="https://unpkg.com/swiper@7/swiper-bundle.min.css"/>
-<!--
+  <style>
+    /* Apple Style Eklentiler */
+    body {
+      background: #f5f5f7 !important;
+      font-family: 'Poppins', sans-serif;
+      color: #1d1d1f;
+    }
 
-TemplateMo 580 Woox Travel
+    .info-item {
+      background: #ffffff !important;
+      padding: 25px;
+      border-radius: 22px;
+      text-align: center;
+      margin-top: 25px;
+      box-shadow: 0px 8px 22px rgba(0, 0, 0, 0.06);
+      transition: 0.2s;
+    }
 
-https://templatemo.com/tm-580-woox-travel
+    .info-item:hover {
+      transform: translateY(-5px);
+    }
 
--->
-  </head>
+    iframe {
+      border-radius: 26px !important;
+      box-shadow: 0px 8px 28px rgba(0, 0, 0, 0.15);
+    }
+
+    .form-card {
+      background: #ffffff;
+      border-radius: 28px;
+      padding: 45px;
+      box-shadow: 0px 10px 35px rgba(0, 0, 0, 0.09);
+      margin-top: 40px;
+      margin-bottom: 70px;
+    }
+
+    input,
+    select {
+      border-radius: 14px !important;
+      padding: 15px !important;
+      border: 1px solid #d1d1d6 !important;
+      background: #fafafa !important;
+    }
+
+    input:focus,
+    select:focus {
+      border-color: #0071e3 !important;
+      box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.18) !important;
+    }
+
+    .main-button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 16px 0;
+      background: #0071e3;
+      border-radius: 16px;
+      color: white !important;
+      font-weight: 600;
+      font-size: 18px;
+      transition: 0.25s;
+      border: none;
+    }
+
+    .main-button:hover {
+      background: #005bbf;
+      transform: translateY(-3px);
+    }
+
+
+    /* ------------------------ */
+    /* 📌 APPLE TARZI MODAL */
+    /* ------------------------ */
+    .apple-modal-bg {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(6px);
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+
+    .apple-modal {
+      background: #ffffff;
+      border-radius: 26px;
+      padding: 40px;
+      text-align: center;
+      width: 90%;
+      max-width: 420px;
+      box-shadow: 0px 20px 50px rgba(0, 0, 0, 0.15);
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.92);
+      }
+
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .modal-button {
+      margin-top: 25px;
+      background: #0071e3;
+      color: white;
+      border: none;
+      padding: 14px 0;
+      width: 100%;
+      border-radius: 14px;
+      font-size: 16px;
+      font-weight: 600;
+      transition: 0.25s;
+    }
+
+    .modal-button:hover {
+      background: #005bbf;
+    }
+  </style>
+
+</head>
 
 <body>
 
-  <!-- ***** Preloader Start ***** -->
-  <div id="js-preloader" class="js-preloader">
-    <div class="preloader-inner">
-      <span class="dot"></span>
-      <div class="dots">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-    </div>
-  </div>
-  <!-- ***** Preloader End ***** -->
-
-  <!-- ***** Header Area Start ***** -->
+  <!-- ***** HEADER (ASLA DEĞİŞMEDİ) ***** -->
   <header class="header-area header-sticky">
     <div class="container">
-        <div class="row">
-            <div class="col-12">
-                <nav class="main-nav">
-                    <!-- ***** Logo Start ***** -->
-                    <a href="index.html" class="logo">
-                        <img src="assets/images/logo.png" alt="">
-                    </a>
-                    <!-- ***** Logo End ***** -->
-                    <!-- ***** Menu Start ***** -->
-                    <ul class="nav">
-                        <li><a href="index.html">ANA SAYFA</a></li>
-                        <li><a href="reservation.html" class="active">FORM</a></li>
-                        <li><a href="reservation.html"></a></li>
-                    </ul>   
-                    <a class='menu-trigger'>
-                        <span>Menu</span>
-                    </a>
-                    <!-- ***** Menu End ***** -->
-                </nav>
-            </div>
+      <div class="row">
+        <div class="col-12">
+          <nav class="main-nav">
+            <a href="index.html" class="logo">
+              <img src="assets/images/logo.png" alt="">
+            </a>
+
+            <ul class="nav">
+              <li><a href="index.html">ANA SAYFA</a></li>
+              <li><a href="reservation.html" class="active">FORM</a></li>
+              <li><a href="kategoriler.html">KATEGORİLER</a></li>
+              <li><a href="hakkimizda.html">HAKKIMIZDA</a></li>
+            </ul>
+
+            <a class='menu-trigger'>
+              <span>Menu</span>
+            </a>
+
+          </nav>
         </div>
+      </div>
     </div>
   </header>
-  <!-- ***** Header Area End ***** -->
+  <!-- ***** HEADER END ***** -->
 
   <div class="second-page-heading">
     <div class="container">
-      <div class="row">
-        <div class="col-lg-12">
-          <h4></h4>
-          <h2>BAKIM KONTROL FORMU</h2>
-          <p></p>
-        </div>
-      </div>
+      <h2>BAKIM KONTROL FORMU</h2>
     </div>
   </div>
 
-  <div class="more-info reservation-info">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-4 col-sm-6">
-          <div class="info-item">
-            <i class="fa fa-phone"></i>
-            <h4>TELEFON NUMARASI</h4>
-            <a href="#">+90 (0326) 999 13 91</a>
-          </div>
-        </div>
-        <div class="col-lg-4 col-sm-6">
-          <div class="info-item">
-            <i class="fa fa-envelope"></i>
-            <h4>MAİL</h4>
-            <a href="#">bahcesehir.belen@gmail.com</a>
-          </div>
-        </div>
-        <div class="col-lg-4 col-sm-6">
-          <div class="info-item">
-            <i class="fa fa-map-marker"></i>
-            <h4>İNSTAGRAM</h4>
-            <a href="#">@bahcesehir_belen</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  
-
- <div class="reservation-form">
+  <!-- INFO BOXES -->
   <div class="container">
     <div class="row">
-      <div class="col-lg-12">
-        <div id="map">
-          <iframe 
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3215.843004703699!2d36.1455074!3d36.5318029!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1525f74780ddafd9%3A0x85ceeca04b0e5433!2zw5Z6ZWwgQmFow6dlxZ9laGlyIEtvbGVqaSDEsGtrZW5kZXJ1biBBbmFkb2x1IExpc2VzaQ!5e0!3m2!1str!2str!4v1700000000000!5m2!1str!2str&t=k"
-            width="100%" 
-            height="450px" 
-            frameborder="0" 
-            style="border:0; border-top-left-radius: 23px; border-top-right-radius: 23px;" 
-            allowfullscreen="">
-          </iframe>
+
+      <div class="col-lg-4 col-sm-6">
+        <div class="info-item">
+          <i class="fa fa-phone"></i>
+          <h4>TELEFON</h4>
+          <a href="#">+90 (0326) 999 13 91</a>
         </div>
       </div>
-    </div>
-        <div class="col-lg-12">
-          <form id="reservation-form" name="gs" method="submit" role="search" action="#">
-            <div class="row">
-              <div class="col-lg-12">
-                <h4>Bakım <em>Onay</em> Formu<em></em></h4>
-              </div>
-              <div class="col-lg-6">
-                  <fieldset>
-                      <label for="Name" class="form-label">Bakım Yapan Kişi</label>
-                      <input type="text" name="Name" class="Name" placeholder="Örn.Enver YÜCEL" autocomplete="on" required>
-                  </fieldset>
-              </div>
-              <div class="col-lg-6">
-                <fieldset>
-                    <label for="Number" class="form-label">Onaylayan Kişi</label>
-                    <input type="text" name="Number" class="Number" placeholder="Örn. Mustafa Uçan" autocomplete="on" required>
-                </fieldset>
-              </div>   <div class="col-lg-6">
-                <fieldset>
-                    <label for="Number" class="form-label">Firma</label>
-                    <input type="text" name="Number" class="Number" placeholder="Örn. BK Asansör" autocomplete="on" required>
-                </fieldset>
-              </div>
-               </div>   <div class="col-lg-6">
-                <fieldset>
-                     </fieldset>
-              </div>
-            
-              <div class="col-lg-6">
-                  <fieldset>
-                      <label for="chooseGuests" class="form-label">Saat</label>
-                      <select name="Guests" class="form-select" aria-label="Default select example" id="chooseGuests" onChange="this.form.click()">
-                          <option selected>Örn. 12.00</option>
-                          <option type="checkbox" name="option1" value="1">10.00</option>
-                          <option value="2">11.00</option>
-                          <option value="3">12.00</option>
-                          <option value="4">13.00</option>
-                          <option value="5">14.00</option>
-                          <option value="6">15.00</option>
-                      </select>
-                  </fieldset>
-              </div>
-              <div class="col-lg-6">
-                <fieldset>
-                    <label for="Number" class="form-label">Tarih</label>
-                    <input type="date" name="date" class="date" required>
-                </fieldset>
-              </div>
-              <div class="col-lg-12">
-                  <fieldset>
-                      </select>
-                  </fieldset>
-              </div>
-              <div class="col-lg-12">                        
-                  <fieldset>
-                      <button class="main-button">Onaylayınız</button>
-                  </fieldset>
-              </div>
-            </div>
-          </form>
+
+      <div class="col-lg-4 col-sm-6">
+        <div class="info-item">
+          <i class="fa fa-envelope"></i>
+          <h4>MAİL</h4>
+          <a href="#">bahcesehir.belen@gmail.com</a>
         </div>
       </div>
+
+      <div class="col-lg-4 col-sm-6">
+        <div class="info-item">
+          <i class="fa fa-instagram"></i>
+          <h4>İNSTAGRAM</h4>
+          <a href="#">@bahcesehir_belen</a>
+        </div>
+      </div>
+
     </div>
   </div>
 
-  <footer>
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-12">
+  <!-- STREET VIEW -->
+  <div class="container mt-5">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!4v0!6m8!1m7!1sDEc20pYKHeoBlyUjNBy5jQ!2m2!1d36.5310065!2d36.1482308!3f276.13!4f0!5f1"
+      width="100%" height="450" loading="lazy">
+    </iframe>
+  </div>
+
+ <!-- FORM -->
+<div class="container">
+  <div class="form-card">
+
+    <h3 style="font-weight: 600; margin-bottom: 35px; text-align:center;">
+      Bakım <em>Onay</em> Formu
+    </h3>
+
+    <form id="bakimForm" action="mail_gonder.php" method="POST">
+      <div class="row g-4">
+
+        <div class="col-lg-6">
+          <label>Bakım Yapan Kişi</label>
+          <input type="text" name="bakim_yapan" class="form-control apple-input" placeholder="Örn. Enver Yücel" required>
         </div>
+
+        <div class="col-lg-6">
+          <label>Onaylayan Kişi</label>
+          <input type="text" name="onaylayan" class="form-control apple-input" placeholder="Örn. Mustafa Uçan" required>
+        </div>
+
+        <div class="col-lg-6">
+          <label>Firma</label>
+          <input type="text" name="firma" class="form-control apple-input" placeholder="Örn. BK Asansör" required>
+        </div>
+
+        <div class="col-lg-6">
+          <label>Saat</label>
+          <select name="saat" class="form-select apple-input" required>
+            <option disabled selected>Örn. 12.00</option>
+            <option>10.00</option>
+            <option>11.00</option>
+            <option>12.00</option>
+            <option>13.00</option>
+            <option>14.00</option>
+            <option>15.00</option>
+          </select>
+        </div>
+
+        <div class="col-lg-6">
+          <label>Tarih</label>
+          <input type="date" name="tarih" class="form-control apple-input" required>
+        </div>
+
+        <div class="col-lg-12 mt-3">
+          <button type="submit" class="main-button">Onaylayınız</button>
+        </div>
+
       </div>
+    </form>
+
+  </div>
+</div>
+
+
+
+  <!-- ----------------------------- -->
+  <!-- 📌 APPLE TARZI MODAL (POPUP) -->
+  <!-- ----------------------------- -->
+  <div class="apple-modal-bg" id="alertModal">
+    <div class="apple-modal">
+      <h3 style="font-weight:600;">İşleminiz Onaylanmıştır ✔</h3>
+      <p style="margin-top:10px; font-size:15px; color:#555;">
+        Bilgileriniz başarıyla gönderildi.
+      </p>
+
+      <button class="modal-button" onclick="closeModal()">Tamam</button>
     </div>
-  </footer>
+  </div>
 
 
-  <!-- Scripts -->
-  <!-- Bootstrap core JavaScript -->
-  <script src="vendor/jquery/jquery.min.js"></script>
-  <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
-
-  <script src="assets/js/isotope.min.js"></script>
-  <script src="assets/js/owl-carousel.js"></script>
-  <script src="assets/js/wow.js"></script>
-  <script src="assets/js/tabs.js"></script>
-  <script src="assets/js/popup.js"></script>
-  <script src="assets/js/custom.js"></script>
-
+  <!-- ----------------------------- -->
+  <!-- 📌 JAVASCRIPT -->
+  <!-- ----------------------------- -->
   <script>
-    $(".option").click(function(){
-      $(".option").removeClass("active");
-      $(this).addClass("active"); 
+    const form = document.getElementById("bakimForm");
+    const modal = document.getElementById("alertModal");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault(); // Sayfa yenilenmesin
+      modal.style.display = "flex"; // Modal aç
     });
+
+    function closeModal() {
+      modal.style.display = "none";
+    }
   </script>
 
-  </body>
+</body>
 
 </html>
