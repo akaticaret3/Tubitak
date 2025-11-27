@@ -2025,7 +2025,7 @@ Deals Page Style
 
 /* 
 ---------------------------------------------
-Reservation Page Style
+BakımOnay Page Style
 --------------------------------------------- 
 */
 
@@ -2083,7 +2083,7 @@ Reservation Page Style
   color: #fff;
 }
 
-.reservation-info {
+.BakımOnay-info {
   margin-top: -99px;
 }
 
@@ -2119,39 +2119,39 @@ Reservation Page Style
   color: #212529;
 }
 
-.reservation-form {
+.BakımOnay-form {
   margin: 120px 0px;
 }
 
-.reservation-form #map {
+.BakımOnay-form #map {
   margin-bottom: -6px;
 }
 
-.reservation-form #reservation-form h4 {
+.BakımOnay-form #BakımOnay-form h4 {
   font-size: 30px;
   text-align: center;
   margin-bottom: 50px;
 }
 
-.reservation-form #reservation-form h4 em {
+.BakımOnay-form #BakımOnay-form h4 em {
   font-style: normal;
   color: #212529;
 }
 
-.reservation-form #reservation-form {
+.BakımOnay-form #BakımOnay-form {
   padding: 60px 120px;
   background-color: #f9f9f9;
   border-bottom-right-radius: 23px;
   border-bottom-left-radius: 23px;
 }
 
-.reservation-form #reservation-form label {
+.BakımOnay-form #BakımOnay-form label {
   font-size: 15px;
   color: #afafaf;
 }
 
-.reservation-form #reservation-form input,
-.reservation-form #reservation-form select {
+.BakımOnay-form #BakımOnay-form input,
+.BakımOnay-form #BakımOnay-form select {
   width: 100%;
   height: 46px;
   background-color: transparent;
@@ -2162,11 +2162,11 @@ Reservation Page Style
   margin-bottom: 30px;
 }
 
-.reservation-form #reservation-form input.date {
+.BakımOnay-form #BakımOnay-form input.date {
   color: #aaa;
 }
 
-.reservation-form #reservation-form button {
+.BakımOnay-form #BakımOnay-form button {
   font-size: 14px;
   color: #fff;
   background-color: #212529;
@@ -2184,7 +2184,7 @@ Reservation Page Style
   overflow: hidden;
 }
 
-.reservation-form #reservation-form button:hover {
+.BakımOnay-form #BakımOnay-form button:hover {
   opacity: 0.8;
 }
 
@@ -2317,7 +2317,7 @@ body {
   .more-info .info-item {
     margin-bottom: 30px;
   }
-  .reservation-form #reservation-form {
+  .BakımOnay-form #BakımOnay-form {
     padding: 45px 30px;
   }
 }
