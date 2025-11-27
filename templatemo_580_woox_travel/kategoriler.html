@@ -18,6 +18,7 @@
       transition: 0.3s;
       box-shadow: 0 10px 20px rgba(0,0,0,0.1);
       text-align: center;
+      cursor: pointer;
     }
 
     .category-box:hover {
@@ -69,15 +70,14 @@
     </div>
   </header>
 
-
-  <!-- SAYFA İÇERİĞİ -->
+  <!-- PAGE CONTENT -->
   <div class="container" style="margin-top:150px;">
     <h2 class="text-center mb-5">KATEGORİLER</h2>
 
     <div class="row g-4">
 
 
-      <!-- ASANSÖR -->
+      <!-- ASANSÖR (tek seçenek) -->
       <div class="col-lg-4 col-md-6">
         <a href="asansorDetay.html">
           <div class="category-box">
@@ -87,27 +87,48 @@
         </a>
       </div>
 
-      <!-- KLİMA -->
+
+      <!-- KLİMA (1–5) -->
       <div class="col-lg-4 col-md-6">
-        <a href="klimaDetay1.html">
-          <div class="category-box">
-            <img src="assets/images/ticari-klima.jpg">
-            <div class="category-title">KLİMA</div>
+        <div class="category-box">
+          <img src="assets/images/ticari-klima.jpg">
+          <div class="category-title">KLİMA</div>
+
+          <div class="px-4 pb-4">
+            <select class="form-select" onchange="git('klimaDetay', this.value)">
+              <option selected disabled>Seç</option>
+              <option value="1">Klima 1</option>
+              <option value="2">Klima 2</option>
+              <option value="3">Klima 3</option>
+              <option value="4">Klima 4</option>
+              <option value="5">Klima 5</option>
+            </select>
           </div>
-        </a>
+        </div>
       </div>
 
-      <!-- YANGIN TÜPÜ -->
+
+      <!-- YANGIN TÜPÜ (1–5) -->
       <div class="col-lg-4 col-md-6">
-        <a href="yanginDetay1.html">
-          <div class="category-box">
-            <img src="assets/images/yangintüpü1.jpg">
-            <div class="category-title">YANGIN TÜPÜ</div>
+        <div class="category-box">
+          <img src="assets/images/yangintüpü1.jpg">
+          <div class="category-title">YANGIN TÜPÜ</div>
+
+          <div class="px-4 pb-4">
+            <select class="form-select" onchange="git('yanginDetay', this.value)">
+              <option selected disabled>Seç</option>
+              <option value="1">Yangın 1</option>
+              <option value="2">Yangın 2</option>
+              <option value="3">Yangın 3</option>
+              <option value="4">Yangın 4</option>
+              <option value="5">Yangın 5</option>
+            </select>
           </div>
-        </a>
+        </div>
       </div>
 
-      <!-- JENERATÖR -->
+
+      <!-- JENERATÖR (tek seçenek) -->
       <div class="col-lg-4 col-md-6">
         <a href="jenaratörDetay.html">
           <div class="category-box">
@@ -117,7 +138,8 @@
         </a>
       </div>
 
-      <!-- KAZAN DAİRESİ -->
+
+      <!-- KAZAN DAİRESİ (tek seçenek) -->
       <div class="col-lg-4 col-md-6">
         <a href="kazanDetay.html">
           <div class="category-box">
@@ -127,9 +149,10 @@
         </a>
       </div>
 
-      <!-- AYDINLATMA (Artık büyük kutu boyutunda) -->
+
+      <!-- AYDINLATMA (1–5) -->
       <div class="col-lg-4 col-md-6">
-        <a href="aydinlatmaDetay.html">
+        <a href="kazanDetay.html">
           <div class="category-box">
             <img src="assets/images/aydinlatma.jpg">
             <div class="category-title">AYDINLATMA</div>
@@ -137,9 +160,10 @@
         </a>
       </div>
 
-      <!-- GÜVENLİK KAMERALARI (Büyük kutu ile uyumlu) -->
-      <div class="col-lg-4 col-md-6">
-        <a href="kameraDetay.html">
+
+      <!-- GÜVENLİK KAMERALARI (1–5) -->
+    <div class="col-lg-4 col-md-6">
+        <a href="kazanDetay.html">
           <div class="category-box">
             <img src="assets/images/kamera.jpg">
             <div class="category-title">GÜVENLİK KAMERALARI</div>
@@ -147,9 +171,10 @@
         </a>
       </div>
 
-      <!-- ELEKTRİK TESİSATI -->
+
+      <!-- ELEKTRİK TESİSATI (1–5) -->
       <div class="col-lg-4 col-md-6">
-        <a href="elektrikDetay.html">
+        <a href="kazanDetay.html">
           <div class="category-box">
             <img src="assets/images/elektrik1.jpg">
             <div class="category-title">ELEKTRİK TESİSATI</div>
@@ -157,7 +182,8 @@
         </a>
       </div>
 
-      <!-- KOMPANZASYON -->
+
+      <!-- KOMPANZASYON (tek seçenek) -->
       <div class="col-lg-4 col-md-6">
         <a href="kompDetay.html">
           <div class="category-box">
@@ -169,6 +195,15 @@
 
     </div>
   </div>
+
+  <!-- SCRIPT -->
+  <script>
+    function git(prefix, no) {
+      if (no) {
+        window.location.href = prefix + no + ".html";
+      }
+    }
+  </script>
 
 </body>
 </html>
