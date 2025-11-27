@@ -6,14 +6,14 @@ import bodyParser from "body-parser";
 
 const app = express();
 app.use(bodyParser.urlencoded({ extended: true }));
-app.use(express.static(".")); 
+app.use(express.static("."));
 
 app.listen(5501, () => {
   console.log("Web sunucusu çalışıyor: http://127.0.0.1:5501");
 });
 
 // Resend
-const resend = new Resend("re_PeA7bcXi_Mebc8MLv47pgfkFC3aZLwady");
+const resend = new Resend("re_Kv6Rqpie_F9EgpTEep57nZrbWYxJionmS");
 
 // ------------------------------
 // 📌 FORM POST — MAIL GÖNDERME
